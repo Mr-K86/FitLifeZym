@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url("bg.jpg");
+    background-size: 100%;
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+nav h1{
+    font-size: 50px;
+}
+ul button{
+    width: 100px;
+    height: 36px;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 3px;
+}
+ul{
+    display: flex;
+    list-style: none;
+}
+ul li a{
+    margin-inline: 10px;
+    font-size: 20px;
+}
+
+
+ul li a:hover{
+    border-bottom: 2px solid rgb(207, 200, 200);
+    border-radius: 3px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 35px;
+    color: blueviolet;
+}
+
+
+nav span{
+    color: red;
+}
+
+.text h1{
+    font-size: 100px;
+    font-family: 'Lato',sans-serif;
+}
+
+div p{
+    font-size: 27px;
+    margin-top: 100px;
+    margin-left: 20px;
+}
+
+
+
+
+
+/* Navigation Bar Styling */
+nav {
+    display: flex;
+    justify-content: space-between; /* Aligns items properly */
+    align-items: center;
+    background-color: #222; /* Dark background */
+    padding: 15px 30px; /* Padding for spacing */
+    position: fixed; /* Fixes nav at the top */
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Ensures nav is on top */
+}
+
+/* Navigation Logo */
+nav h1 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav h1 span {
+    color: #f39c12; /* Highlight color */
+}
+
+/* Navigation Links */
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 13px;
+    transition: 0.1s ease-in-out;
+    padding: 8px 15px;
+    border-radius: 2px;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+    background-color: #f39c12;
+    color: #222;
+}
+
+/* Responsive Navigation */
+@media (max-width: 500px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+
+
+
+
+
+
